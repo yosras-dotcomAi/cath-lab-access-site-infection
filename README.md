@@ -1,3 +1,4 @@
+[README.md](https://github.com/user-attachments/files/35524245/README.md)
 # Access-Site Infection After Cardiac Catheterisation: STEMI vs Elective PCI
 
 > **Important note on data:** This project uses **simulated data**. It contains no patient or hospital data. The dataset was built to resemble the scale and structure of UK cardiac audit data (NICOR/BCIS), so the analysis workflow looks like a real surveillance project. The infection risks are set within ranges published in the medical literature, but the extra risk for urgent STEMI cases is an **assumption**, not a published finding. Results show how the analysis works, not what any real cath lab achieves.
@@ -5,7 +6,7 @@
 | | |
 |---|---|
 | **Live dashboard** | [Open the Streamlit app](https://cath-lab-access-site-infection-jtnbpsxxuhgsjclysbwxpr.streamlit.app/) |
-| **Project slides** | [View the presentation]([Cath_Lab_Infection_Slides.pptx](https://github.com/user-attachments/files/34542184/Cath_Lab_Infection_Slides.pptx)
+| **Project slides** | [View the presentation](https://github.com/user-attachments/files/34542184/Cath_Lab_Infection_Slides.pptx) |
 
 
 ## Question
@@ -117,7 +118,6 @@ streamlit run app.py         # opens the interactive dashboard
 - [x] SQL queries
 - [x] Interactive Streamlit dashboard ([live](https://cath-lab-access-site-infection-jtnbpsxxuhgsjclysbwxpr.streamlit.app/))
 - [x] Project slides
-- [ ] Power BI dashboard for infection-prevention reporting (in progress)
 
 ## Repository structure
 
@@ -136,8 +136,6 @@ cath-lab-access-site-infection/
 ├── sql/
 │   ├── queries.sql
 │   └── run_queries.py
-├── docs/
-│   └── Cath_Lab_Infection_Slides.pptx
 ├── images/                  # charts used in this README
 └── README.md
 ```
