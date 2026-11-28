@@ -1,4 +1,3 @@
-[README.md](https://github.com/user-attachments/files/35555058/README.md)
 # Access-Site Infection After Cardiac Catheterisation: STEMI vs Elective PCI
 
 > **Important note on data:** This project uses **simulated data**. It contains no patient or hospital data. The dataset was built to resemble the scale and structure of UK cardiac audit data (NICOR/BCIS), so the analysis workflow looks like a real surveillance project. The infection risks are set within ranges published in the medical literature, but the extra risk for urgent STEMI cases is an **assumption**, not a published finding. Results show how the analysis works, not what any real cath lab achieves.
